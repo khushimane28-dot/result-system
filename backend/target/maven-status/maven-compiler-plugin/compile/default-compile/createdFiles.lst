@@ -1,0 +1,17 @@
+com/example/vitresult/dto/SemesterResultRequest$StudentInfo.class
+com/example/vitresult/repo/SubjectRepository.class
+com/example/vitresult/dto/SemesterResultRequest$SubjectInput.class
+com/example/vitresult/repo/StudentRepository.class
+com/example/vitresult/dto/SemesterResultResponse$StudentInfo.class
+com/example/vitresult/domain/Mark.class
+com/example/vitresult/dto/SemesterResultRequest.class
+com/example/vitresult/dto/SemesterResultResponse$Overall.class
+com/example/vitresult/config/CorsConfig.class
+com/example/vitresult/controller/ResultController.class
+com/example/vitresult/domain/Student.class
+com/example/vitresult/service/ResultService.class
+com/example/vitresult/dto/SemesterResultResponse$SubjectComputed.class
+com/example/vitresult/VitResultApplication.class
+com/example/vitresult/dto/SemesterResultResponse.class
+com/example/vitresult/domain/Subject.class
+com/example/vitresult/repo/MarkRepository.class

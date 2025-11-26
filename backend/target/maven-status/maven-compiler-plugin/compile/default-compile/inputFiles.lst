@@ -1,0 +1,12 @@
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/VitResultApplication.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/config/CorsConfig.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/controller/ResultController.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/domain/Mark.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/domain/Student.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/domain/Subject.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/dto/SemesterResultRequest.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/dto/SemesterResultResponse.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/repo/MarkRepository.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/repo/StudentRepository.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/repo/SubjectRepository.java
+/Users/ravi/Downloads/vit-results/backend/src/main/java/com/example/vitresult/service/ResultService.java
